@@ -1,0 +1,57 @@
+from turtle import *
+def draw_grass():
+    penup()
+    goto(-150,0)
+    pendown()
+    color('green')
+    begin_fill()
+    forward(300)
+    left(90)
+    forward(125)
+    left(90)
+    forward(300)
+    left(90)
+    forward(125)
+    left(90)
+    end_fill()
+
+def draw_night():
+    color('dark blue')
+    penup()
+    goto(-150, 125)
+    pendown()
+    begin_fill()
+    for i in range(4):
+        forward(300)
+        left(90)
+    end_fill()
+
+def draw_moon():
+    color('gainsboro')
+    penup()
+    goto(100, 275)
+    pendown()
+    begin_fill()
+    circle(25)
+    end_fill()
+
+def draw_house():
+    color('dark sea green')
+    penup()
+    goto(15, 60)
+    pendown()
+    begin_fill()
+    for i in range(2):
+        forward(50)
+        left(90)
+        forward(100)
+        left(90)
+    end_fill()
+    color('yellow')
+    penup()
+    goto(40, 85)
+    pendown()
+    begin_fill()
+    circle(20)
+    end_fill()
+    
